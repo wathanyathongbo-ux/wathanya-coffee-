@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House</title>
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                'coffee-brown': '#6F4E37',
+                'coffee-light': '#D7C3A4',
+                'accent-blue': '#4A90E2',
+            },
+            fontFamily: {
+                mali: ['Mali', 'sans-serif'],
+                dmserif: ['DM Serif Display', 'serif'],
+            }
+        }
+    }
+}
+</script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Mali:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="bg-coffee-brown text-white shadow-xl sticky top-0 z-50 px-10 py-6">
+    <div class="flex items-center justify-between">
+        <div class="flex items-center space-x-5"> <img src="images/logo.jpg" class="w-40 h-25 rounded-full border-2 border-white object-cover shadow-lg">
+             <h1 class="text-5xl font-dmserif tracking-wider hidden sm:block"> Welcome Coffee House</h1>
+        </div>
+
+        <!-- ขวา: เมนูใหญ่ขึ้น -->
+        <div class="font-dmserif flex items-center space-x-8 text-2xl font-semibold">
+            <a href="#" class="hover:text-yellow-300 transition duration-300">🏠 Home</a>
+            <a href="#Coffee" class="hover:text-yellow-300 transition duration-300">☕ Coffee</a>
+            <a href="#About" class="hover:text-yellow-300 transition duration-300 hidden md:block">📄 About</a>
+            <a href="#Promotions" class="hover:text-yellow-300 transition duration-300 hidden sm:block">🎉 Promotions</a>
+        </div>
+
+    </div>
+</nav>
+
+    <div class="w-full">
+    <img src="images/banner2.jpg" 
+         class="w-full h-[60vh] object-cover object-center shadow-md">
+</div>
+    <section id="About" class="py-12 bg-yellow-50">
+    <h2 class="text-4xl font-mali text-center mb-8">เกี่ยวกับเรา</h2>
+    <p class=" fmax-w-4xl font-mali mx-auto text-center text-lg leading-relaxed text-gray-700 px-6">
+        Coffee House เกิดจากความตั้งใจที่จะสร้างพื้นที่เล็ก ๆ สำหรับคนรักกาแฟให้ได้พักใจและเติมพลังในทุกวัน  
+        เราคัดสรรเมล็ดกาแฟคุณภาพดีจากหลายแหล่งปลูก รวมถึงเมล็ดคั่วพิเศษสูตรเฉพาะของร้าน  
+        เพื่อให้ทุกแก้วมีกลิ่นหอมและรสชาติที่เป็นเอกลักษณ์  
+
+        <br><br>
+
+        นอกจากกาแฟ เรายังมีเมนูเครื่องดื่มและของหวานที่คิดค้นอย่างใส่ใจ  
+        พร้อมบรรยากาศอบอุ่นสบาย ๆ ที่ออกแบบให้เป็น “มุมพักใจ” สำหรับทุกคน  
+        ไม่ว่าจะนั่งทำงาน พูดคุย หรือพักผ่อนในวันสบาย ๆ  
+
+        <br><br>
+
+        Coffee House — แก้วที่เต็มไปด้วยความตั้งใจ  
+        และรอยยิ้มที่อยากมอบให้คุณในทุกวัน 🤎
+    </p>
+</section>
+
+    <!-- Promotions -->
+<section id="Promotions" 
+         class="w-full py-12 bg-[url('/images/banner3.jpg')] bg-cover bg-center bg-no-repeat">
+    <h2 class="font-mali text-4xl text-gray-300 font-bold text-center mb-10">
+        โปรโมชั่นพิเศษ
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+        <!-- Card 1 -->
+        <div class="bg-white/95 backdrop-blur-sm rounded-xl shadow-md p-8 text-center 
+                    transition transform hover:scale-105">
+            <h3 class="text-4xl font-dmserif mb-2">🎉 Happy Hour</h3>
+            <p class="font-mali text-lg leading-relaxed text-gray-700 mb-9">
+                ซื้อ 1 แถม 1 ทุกเมนูเครื่องดื่ม<br>เวลา 14:00 - 16:00 น.
+            </p>
+            <span class="inline-block bg-pink-400 text-white px-8 py-2 rounded-full font-mali">
+                ทุกวัน
+            </span>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white/95 backdrop-blur-sm rounded-xl shadow-md p-8 text-center 
+                    transition transform hover:scale-105">
+            <h3 class="text-4xl font-dmserif mb-2">🫐 Member Day</h3>
+            <p class="font-mali text-lg leading-relaxed text-gray-700 mb-9">
+                สมาชิกได้รับส่วนลด 20%<br>ทุกเมนูในร้าน
+            </p>
+            <span class="inline-block bg-purple-400 text-white px-8 py-2 rounded-full font-mali">
+                ทุกวันพุธ
+            </span>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white/95 backdrop-blur-sm rounded-xl shadow-md p-8 text-center 
+                    transition transform hover:scale-105">
+            <h3 class="text-4xl font-dmserif mb-2">🌙 Night Owl</h3>
+            <p class="font-mali text-lg leading-relaxed text-gray-700 mb-9">
+                ลด 15% เมนูทั้งหมด<br>หลัง 18:00 น.
+            </p>
+            <span class="inline-block bg-blue-400 text-white px-8 py-2 rounded-full font-mali">
+                ทุกวัน
+            </span>
+        </div>
+
+    </div>
+</section>
+
+    
+
+<section id="Coffee" class="py-12 bg-yellow-50">
+    <h2 class="text-4xl font-mali text-center mb-10">เมนูแนะนำ</h2>
+    <!-- ใช้ grid ห่อทั้งหมด -->
+    <div class="max-w-6xl w-full mx-auto mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 px-4">
+
+        <!-- Card 1 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <img class="h-48 w-96 object-contain" src="images/Americano.jpg" />
+            <div class="p-6">
+                <h5 class="text-2xl font-dmserif font-bold">Americano 50 บาท</h5>
+                <button class="font-mali mt-2 bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded">สั่งซื้อ</button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <img class="h-48 w-96 object-contain" src="images/latte.jpg" />
+            <div class="p-5">
+                <h5 class="text-2xl font-dmserif font-bold">latte 50 บาท</h5>
+                <button class=" font-mali mt-4 bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded">สั่งซื้อ</button>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+             <img class="h-48 w-96 object-contain" src="images/macchiato.jpg" />
+             <div class="p-5">
+                <h5 class="text-2xl font-dmserif font-bold">macchiato 45 บาท</h5>
+                <button class="font-mali mt-4 bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded">สั่งซื้อ</button>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <img class="h-48 w-96 object-contain" src="images/chathai.jpg" />
+            <div class="p-5">
+                <h5 class="text-2xl font-dmserif font-bold">Thai Tea 45 บาท</h5>
+                <button class="font-mali mt-4 bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded">สั่งซื้อ</button>
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <img class="h-48 w-96 object-contain" src="images/matcha latte.jpg" />
+            <div class="p-5">
+                <h5 class="text-2xl font-dmserif font-bold">matcha latte 50 บาท</h5>
+                <button class="font-mali mt-4 bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded">สั่งซื้อ</button>
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <img class="h-48 w-96 object-contain" src="images/Iced Peach Tea.jpg" />
+            <div class="p-5">
+                <h5 class="text-2xl font-dmserif font-bold">Iced Peach Tea 45 บาท</h5>
+                <button class="font-mali mt-4 bg-blue-500 hover:bg-blue-600 text-white py-2 px-4 rounded">สั่งซื้อ</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    
+    <footer class="bg-coffee-brown text-2xl text-white text-center py-6">
+    <div class="max-w-5xl mx-auto px-4 font-mali">
+
+        <h3 class="text-3xl font-m mb-4">ติดต่อเรา</h3>
+
+        <p>📍 99/61 หมู่2 ตำบลบางกระเบา อำเภอนครชัยศรี จังหวัดนครปฐม</p>
+        <p>☎ 099-988-9889</p>
+
+        <div class="flex flex-col items-center space-y-3 mt-4 text-3xl">
+
+            <!-- Instagram -->
+            <a href="#" class="hover:text-yellow-300 flex items-center space-x-2">
+                <i class="bi bi-instagram"></i>
+                <span class="text-2xl">coffee_house898</span>
+            </a>
+
+            <!-- Line -->
+            <a href="#" class="hover:text-yellow-300 flex items-center space-x-2">
+                <i class="bi bi-chat-dots-fill"></i>
+                <span class="text-2xl">@coffeehouse898</span>
+            </a>
+
+        </div>
+
+        <p class="mt-6">&copy; by Coffee House898</p>
+    </div>
+</footer>
+</body>
+</html>
